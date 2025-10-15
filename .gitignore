@@ -1,0 +1,55 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+
+# Virtual environments
+.venv/
+venv/
+ENV/
+env/
+
+# UV package manager
+.uv/
+uv.lock
+
+# Output directories - generated content
+output/
+local_llm/results/
+
+# PDF files - often contain sensitive documents
+pdfs/*.pdf
+
+# Keep directory structure but ignore contents
+!pdfs/.gitkeep
+!output/.gitkeep
+!local_llm/results/.gitkeep
+
+# IDE and Editor
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+
+# Testing
+.pytest_cache/
+.coverage
+htmlcov/
+*.cover
+
+# Type checking
+.mypy_cache/
+.dmypy.json
+dmypy.json
+
+# Logs
+*.log
+
+# Distribution / packaging
+build/
+dist/
+*.egg-info/
