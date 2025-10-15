@@ -16,16 +16,16 @@ env/
 uv.lock
 
 # Output directories - generated content
-output/
-local_llm/results/
+# Ignore contents but not the directories themselves
+output/*
+!output/.gitkeep
+
+local_llm/results/*
+!local_llm/results/.gitkeep
 
 # PDF files - often contain sensitive documents
-pdfs/*.pdf
-
-# Keep directory structure but ignore contents
+pdfs/*
 !pdfs/.gitkeep
-!output/.gitkeep
-!local_llm/results/.gitkeep
 
 # IDE and Editor
 .vscode/
@@ -53,3 +53,5 @@ dmypy.json
 build/
 dist/
 *.egg-info/
+
+/CLAUDE.md
